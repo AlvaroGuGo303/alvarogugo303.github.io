@@ -82,7 +82,7 @@ export const ui = {
 				date: 'Septiembre 2025 - Actualidad',
 				company: 'AlveoForge',
 				description:
-					'Fundador y desarrollador de **AlveoForge** ([alveoforge.com](https://alveoforge.com)): plataforma de **generación automática determinista** de backends **Java Spring Boot Hexagonales** desde SQL. Responsable del ciclo completo; **Java 25**, CRUD, JWT, tests y OpenAPI. Multi-BD SQL/MongoDB/Redis, outbox; monolito modular con **vertical slicing** o microservicios. Generador con **cobertura de tests al 95–100%** + E2E; perfiles Maven. Documentación bajo solicitud. Lanzamiento: **julio–agosto 2026**.',
+					'Fundador y desarrollador de **AlveoForge** ([alveoforge.com](https://alveoforge.com)): plataforma de **generación automática determinista** de backends **Java Spring Boot Hexagonales** desde SQL. Responsable del ciclo completo; **Java 25**, CRUD, JWT, tests y OpenAPI. Multi-BD SQL/MongoDB/Redis, outbox; monolito modular con **vertical slicing** o microservicios. Generador con **cobertura de tests al 95–100%** + E2E; perfiles Maven. Documentación bajo solicitud. Lanzamiento: **12 de enero de 2027**.',
 				tasks: [],
 				tags: [
 					'Java 25',
@@ -298,7 +298,7 @@ export const ui = {
 				date: 'September 2025 - Present',
 				company: 'AlveoForge',
 				description:
-					'Founder and developer of **AlveoForge** ([alveoforge.com](https://alveoforge.com)): a platform for **deterministic automatic generation** of **Hexagonal Java Spring Boot** backends from SQL. Responsible for the full cycle; **Java 25**, CRUD, JWT, tests and OpenAPI. Multi-DB SQL/MongoDB/Redis, outbox; modular monolith with **vertical slicing** or microservices. Generator with **95–100% test coverage** + E2E; Maven profiles. Documentation on request. Launch: **July–August 2026**.',
+					'Founder and developer of **AlveoForge** ([alveoforge.com](https://alveoforge.com)): a platform for **deterministic automatic generation** of **Hexagonal Java Spring Boot** backends from SQL. Responsible for the full cycle; **Java 25**, CRUD, JWT, tests and OpenAPI. Multi-DB SQL/MongoDB/Redis, outbox; modular monolith with **vertical slicing** or microservices. Generator with **95–100% test coverage** + E2E; Maven profiles. Documentation on request. Launch: **January 12, 2027**.',
 				tasks: [],
 				tags: [
 					'Java 25',
